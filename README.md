@@ -41,6 +41,8 @@ limits). If converged, go to step 9.
 9. Calculate all the line flows, slack bus power, line losses and reactive power generations at 
 other generator buses and print the results.
 # CIRCUIT DIAGRAM:
+<img width="857" height="461" alt="image" src="https://github.com/user-attachments/assets/d197afe5-598d-4538-9298-4e270cd4f6d6" />
+
 # OUTPUT:
 # RESULT:
 Thus,To carry out the load flow analysis for the given network by Newton-Raphson method 
