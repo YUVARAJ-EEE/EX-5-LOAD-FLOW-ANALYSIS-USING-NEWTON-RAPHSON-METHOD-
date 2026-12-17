@@ -41,7 +41,7 @@ limits). If converged, go to step 9.
 9. Calculate all the line flows, slack bus power, line losses and reactive power generations at 
 other generator buses and print the results.
 # CIRCUIT DIAGRAM:
-<img width="454" height="227" alt="PSAEXP5" src="https://github.com/user-attachments/assets/0b4f866a-12c8-4777-915d-308221f64f46" />
+<img width="649" height="386" alt="PSAEXP5" src="https://github.com/user-attachments/assets/0b4f866a-12c8-4777-915d-308221f64f46" />
 
 # OUTPUT:
 <img width="649" height="386" alt="image" src="https://github.com/user-attachments/assets/5f09e1cd-4a2a-4b32-9c6a-f1eaacdbe65b" />
